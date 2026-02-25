@@ -1,0 +1,28 @@
+[
+  // I deleted all the data for privacy reasons
+
+
+  {
+    "userid": 21077854564654784,
+    "discordname": "wasdfasdfastin",
+    "playerID": "694",
+    "totalEarnings": 0,
+    "crystals": 200,
+    "gambleEarnings": 2000,
+    "totalGambled": 3400,
+    "inventory": {
+      "freespins": 0,
+      "rouletteGames": 0,
+      "rewards": 0,
+      "lootboxes": 0,
+      "guessGames": 0
+    },
+    "banker": false,
+    "level": 0,
+    "banners": [
+      "default"
+    ],
+    "equippedBanner": "default",
+    "lastMatch": "2022/12/30"
+  }
+]
